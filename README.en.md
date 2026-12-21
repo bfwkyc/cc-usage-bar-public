@@ -2,6 +2,10 @@
 
 A Claude Code plugin that shows your subscription usage in a band above the input box.
 
+![Example band above the input box](public/images/cc-usage-bar-statusline.png)
+
+The image above is an example. The numbers and the project name are placeholders.
+
 - Remaining percentage for the 5-hour and weekly limits
 - Pace of the 5-hour limit (whether it would run out before the reset at the current rate)
 - Context usage, estimated session cost, model, reasoning effort, and whether the advisor was used
